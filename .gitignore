@@ -1,33 +1,28 @@
-# Secrets
-.env
-.env.*
-!.env.example
+# Python virtual environments
+.venv/
+.venv-oasis/
+venv/
+env/
 
-# Python
+# Python bytecode & test caches
 __pycache__/
 *.py[cod]
-.venv/
-venv/
+*$py.class
 .pytest_cache/
+.coverage
 
-# Node / Next.js
-node_modules/
-.next/
-out/
-dist/
-
-# Data and local DBs
+# Local SQLite databases & test artifacts
 *.db
 *.sqlite
 *.sqlite3
-data/raw/
-data/cache/
 
-# OS / editors
+# Environment variables & secrets
+.env
+.env.*
+
+# IDE & OS files
+.vscode/
+.vs/
+.idea/
 .DS_Store
 Thumbs.db
-.vscode/
-.idea/
-
-# Local agent/plugin state
-.omc/
